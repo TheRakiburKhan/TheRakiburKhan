@@ -15,7 +15,7 @@ Started my journey with competitive programming and slowly gained interest in so
 - 🔭 I’m currently working at @EasitalTechnologies
 - :computer: Most used line of code `git commit -m "Initial Commit"`
 - 🤔 I’m looking for help with Outstanding Blog ideas.
-🌱 I’m currently learning many things, I believe that everyday is a learning opportunity.
+  🌱 I’m currently learning many things, I believe that everyday is a learning opportunity.
 - 👯 I’m currently open for work and employment opportunities (remote and relocation)
 - 😄 Pronouns: He, Fat & Happy 😄
 - 📫 How to reach me: therakiburkhan@gmail.com.
@@ -26,7 +26,7 @@ Started my journey with competitive programming and slowly gained interest in so
 
 <!-- TODO: Make technologies links takes you to repositories -->
 
-[![Swift5](https://img.shields.io/badge/-Swift_5-F05138?style=for-the-badge&labelColor=black&logo=swift&logoColor=#F05138)](#) [![iOS](https://img.shields.io/badge/-iOS-FFFFFF?style=for-the-badge&labelColor=black&logo=apple&logoColor=#000000)](#) [![macOS](https://img.shields.io/badge/-macOS-FFFFFF?style=for-the-badge&labelColor=black&logo=apple&logoColor=#000000)](#) [![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=for-the-badge&labelColor=black&logo=kotlin&logoColor=7F52FF)](#) [![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&labelColor=black&logo=android&logoColor=#3DDC84)](#) [![C](https://img.shields.io/badge/-C_Language-A8B9CC?style=for-the-badge&labelColor=black&logo=c&logoColor=#A8B9CC)](#) [![Shell Script](https://img.shields.io/badge/-Shell_Script-FCC624?style=for-the-badge&labelColor=black&logo=linux&logoColor=#FCC624)](#)
+[![Swift5](https://img.shields.io/badge/-Swift-F05138?style=for-the-badge&labelColor=black&logo=swift&logoColor=#F05138)](#) [![iOS](https://img.shields.io/badge/-iOS-FFFFFF?style=for-the-badge&labelColor=black&logo=apple&logoColor=#000000)](#) [![macOS](https://img.shields.io/badge/-macOS-FFFFFF?style=for-the-badge&labelColor=black&logo=apple&logoColor=#000000)](#) [![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=for-the-badge&labelColor=black&logo=kotlin&logoColor=7F52FF)](#) [![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&labelColor=black&logo=android&logoColor=#3DDC84)](#) [![C](https://img.shields.io/badge/-C_Language-A8B9CC?style=for-the-badge&labelColor=black&logo=c&logoColor=#A8B9CC)](#) [![Shell Script](https://img.shields.io/badge/-Shell_Script-FCC624?style=for-the-badge&labelColor=black&logo=linux&logoColor=#FCC624)](#)
 
 <!--
 ### Tutorials
@@ -63,10 +63,6 @@ Started my journey with competitive programming and slowly gained interest in so
 - :email: ipenywis@gmail.com
 -->
 
-#### Profile Visits 
-
-![visitors](https://visitor-badge.glitch.me/badge?page_id=TheRakiburKhan.visitor-badge)
-
 <!--
 <details>
 <summary>
@@ -87,35 +83,36 @@ CoderOne is a youtube channel for learning Web/Mobile development, coding and de
 <!--START_SECTION:waka-->
 <!--
 ```text
-TypeScript   15 hrs 41 mins  ████████████████████▓░░░░   82.29 % 
-HTML         1 hr 50 mins    ██▒░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-Markdown     1 hr 27 mins    ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
-Other        2 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
-YAML         2 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+TypeScript   15 hrs 41 mins  ████████████████████▓░░░░   82.29 %
+HTML         1 hr 50 mins    ██▒░░░░░░░░░░░░░░░░░░░░░░   09.61 %
+Markdown     1 hr 27 mins    ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 %
+Other        2 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
+YAML         2 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
 ```
 -->
 <!--END_SECTION:waka-->
+
 >
 
 ### Numbers
-![TheRakiburKhan's github stats](https://github-stats.therakiburkhan.me/api?username=TheRakiburKhan&show_icons=true&hide_border=true&count_private=true&theme=dracula)
 
-![TheRakiburKhan's github streak](https://github-readme-streak-stats.herokuapp.com/?user=therakiburkhan&hide_border=true&theme=dracula)
+![TheRakiburKhan's github stats](https://github-stats.therakiburkhan.dev/api?username=TheRakiburKhan&show_icons=true&hide_border=true&count_private=true&theme=dracula)
 
-![TheRakiburKhan's Top Languages](https://github-stats.therakiburkhan.me/api/top-langs/?username=TheRakiburKhan&show_icons=true&hide_border=true&layout=compact&theme=dracula)
+![TheRakiburKhan's github streak](https://github-streak.therakiburkhan.dev/?user=therakiburkhan&hide_border=true&theme=dracula)
 
-![TheRakiburKhan's wakatime stats](https://github-stats.therakiburkhan.me/api/wakatime?username=@TheRakiburKhan&theme=dracula)
+![TheRakiburKhan's Top Languages](https://github-stats.therakiburkhan.dev/api/top-langs/?username=TheRakiburKhan&show_icons=true&hide_border=true&layout=compact&theme=dracula)
+
+![TheRakiburKhan's wakatime stats](https://github-stats.therakiburkhan.dev/api/wakatime?username=@TheRakiburKhan&theme=dracula)
 
 </details>
 
-## Visit me at [therakiburkhan.me](http://therakiburkhan.me)
+## Visit me at [therakiburkhan](http://therakiburkhan.dev)
 
 [reactplaylist]: https://www.youtube.com/watch?v=KxXXEL-k47Y&list=PLvXDmnBbOF7RnYiZvDwl2Pzcs2kfi10wd
 [vscodetutorial]: https://www.youtube.com/watch?v=Bkie2ai8qeE&t=8s
 [htmltutorial]: https://www.youtube.com/watch?v=VK6MXVxOsws&t=27s
 [javascripttutorial]: https://www.youtube.com/watch?v=D-LHKvmX37E
-
-[website]: http://therakiburkhan.me
+[website]: http://therakiburkhan.dev
 [twitter]: https://twitter.com/TheRakiburKhan
 [instagram]: https://instagram.com/TheRakiburKhan
 [linkedin]: https://linkedin.com/in/TheRakiburKhan
