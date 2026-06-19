@@ -104,6 +104,8 @@ YAML         2 mins          ░░░░░░░░░░░░░░░░░
 
 ![TheRakiburKhan's wakatime stats](https://github-stats.therakiburkhan.dev/api/wakatime?username=@TheRakiburKhan&theme=dracula)
 
+<img style="width: 100%; height: auto;" src="https://wakatime.com/share/@TheRakiburKhan/72e8915a-05f3-4999-846e-06908fe2ffe8.svg" />
+
 </details>
 
 ## Visit me at [therakiburkhan](http://therakiburkhan.dev)
